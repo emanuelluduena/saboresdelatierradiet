@@ -95,7 +95,7 @@ function aplicarBusquedaDesdeURL() {
    WHATSAPP
    ===================================== */
 function abrirWhatsApp() {
-  const telefono = "5493515426971";
+  const telefono = "5493516718415";
   const mensaje = "Hola, quiero hacer una consulta";
   const url = "https://wa.me/" + telefono + "?text=" + encodeURIComponent(mensaje);
   window.open(url, "_blank");
@@ -760,7 +760,7 @@ document.addEventListener("click", function(e) {
 
   const mensaje = encodeURIComponent(textoPedido);
 
-  const numeroPrincipal = "5493515426971";
+  const numeroPrincipal = "5493516718415";
   const numeroSecundario = "5493516718415";
   const linkPrincipal = `https://wa.me/${numeroPrincipal}?text=${mensaje}`;
   const linkSecundario = `https://wa.me/${numeroSecundario}?text=${mensaje}`;
@@ -1164,7 +1164,7 @@ if (footerPrincipal) {
         </a>
       </p>
       <p>📲 WhatsApp:
-        <a href="https://wa.me/5493515426971" target="_blank">Escribinos</a>
+        <a href="https://wa.me/5493516718415" target="_blank">Escribinos</a>
       </p>
       <p>📸
         <a href="https://www.instagram.com/saboresdelatierradiet/" target="_blank" class="footer-link">
